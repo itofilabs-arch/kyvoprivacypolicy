@@ -28,18 +28,19 @@
 <body>
 <main>
   <h1>Kyvo Privacy Policy</h1>
-  <p class="muted">Effective date: 22 November 2026 · App package: com.itofi.kyvo</p>
+  <p class="muted">Effective date: 4 December 2026 · App package: com.itofi.kyvo</p>
 
-  <p>This policy explains how Kyvo (“the app”, “we”, “us”), published by itofi, handles information.
+  <p>This policy explains how Kyvo (“the app”, “we”, “us”), developed and published by Itofi Labs, handles information.
   Kyvo lets you run separate copies (“clones”) of apps that are already installed on your device,
-  each in its own isolated space on your phone.</p>
+  each with its own data folder on your phone. Clones are not fully isolated from each other (see
+  section 7).</p>
 
   <div class="summary">
     <strong>In short</strong>
     <ul>
       <li>Kyvo has no accounts, no servers of its own, no ads and no analytics.</li>
       <li>We do not collect, sell or share your personal data.</li>
-      <li>Everything Kyvo stores stays on your device and is deleted when you remove a clone, clear the app’s data or uninstall Kyvo.</li>
+      <li>What Kyvo stores stays on your device. You can delete it as described in section 6.</li>
       <li>Apps you clone keep their own privacy policies and may send data to their own servers, just as they would outside Kyvo.</li>
     </ul>
   </div>
@@ -50,7 +51,7 @@
     <tr><th>What</th><th>Why</th></tr>
     <tr><td>The list of apps installed on your device</td><td>To show which apps you can clone. Read when you open the app picker; not stored or transmitted.</td></tr>
     <tr><td>Your clones and their names, icons and settings</td><td>So your clones appear on the home screen the way you set them up.</td></tr>
-    <tr><td>Each clone’s app data (logins, files, caches)</td><td>Each clone keeps its own data, separate from the original app and from other clones.</td></tr>
+    <tr><td>Each clone’s app data (logins, files, caches)</td><td>Each clone keeps its own data folder, apart from the original app’s. A Google sign-in is shared by clones that have the same clone number.</td></tr>
     <tr><td>A randomly generated virtual device identity per clone (for example a virtual Android ID, IMEI, serial number and MAC address)</td><td>So each clone looks like a separate device to the app inside it. These values are random, are not your device’s real identifiers and are erased with the clone.</td></tr>
   </table>
 
@@ -60,7 +61,7 @@
 
   <h2>3. Permissions</h2>
   <p>Kyvo requests a broad set of Android permissions (for example camera, microphone, location,
-  contacts, storage, phone and accounts). Kyvo itself does not use these to collect anything. They
+  contacts, storage, phone state and accounts). Kyvo itself does not use these to collect anything. They
   exist so that the apps you clone can use the same features they would use normally, such as a
   cloned messaging app taking a photo or a cloned map app reading your location. Android still asks
   you before granting sensitive permissions, and you can revoke them at any time in your device
@@ -71,12 +72,20 @@
     <li><strong>Display over other apps, foreground service:</strong> to keep running clones working while they are in use.</li>
     <li><strong>Storage:</strong> so cloned apps can read and save files you give them.</li>
   </ul>
+  <p>Kyvo does not request SMS, call log or direct phone-call permissions, so some features of cloned
+  apps that need them will not work.</p>
+  <p>If you turn on the app lock, Android checks your screen lock or fingerprint. Kyvo only learns
+  whether the check succeeded and never receives your PIN, pattern or fingerprint.</p>
 
   <h2>4. Apps you clone</h2>
   <p>A cloned app is the original app running inside Kyvo. What it collects, and where it sends that
   information, is controlled by that app’s developer and governed by its own privacy policy, not this
-  one. Kyvo does not read, intercept or store the content of cloned apps beyond keeping their data on
-  your device so they keep working.</p>
+  one. To run a cloned app, Kyvo has to intercept requests between that app and Android. Kyvo does not
+  collect the content of cloned apps or send it to us; it keeps their data on your device so they keep
+  working.</p>
+  <p>Kyvo is designed not to clone banking, payment, wallet, password, authenticator, VPN and security
+  apps. It recognises them automatically, which may not catch every one, so do not clone any app that
+  handles money or passwords.</p>
 
   <h2>5. Data sharing and sale</h2>
   <p>We do not share, sell, rent or trade any information, because we do not receive any.</p>
@@ -84,14 +93,24 @@
   <h2>6. Data retention and deletion</h2>
   <p>All data lives on your device. You can delete it at any time:</p>
   <ul>
-    <li>Remove a clone in Kyvo to erase that clone and all its data.</li>
-    <li>Clear Kyvo’s data in Android Settings › Apps › Kyvo › Storage to erase everything.</li>
-    <li>Uninstall Kyvo to erase everything.</li>
+    <li>Remove a clone in Kyvo to erase that clone’s own data. Files it saved to shared folders such as
+    Downloads or Pictures stay, and a Google sign-in shared with other clones of the same number stays
+    until those are removed too.</li>
+    <li>Clear Kyvo’s data in Android Settings › Apps › Kyvo › Storage, or uninstall Kyvo, to erase what
+    Kyvo keeps in its private storage. Files saved to shared folders stay until you delete them.</li>
+    <li>Information a cloned app has already sent to its developer is not affected. Ask that developer to
+    delete it.</li>
   </ul>
+  <p>Kyvo’s data is excluded from Android backups.</p>
 
   <h2>7. Security</h2>
-  <p>Clone data is kept in Kyvo’s private app storage, which other apps on your device cannot access.
+  <p>Clone data is kept in Kyvo’s private app storage, which Android protects from apps installed outside
+  Kyvo. This does not cover files a clone saves to shared folders, or a rooted or compromised device.
   Because nothing is transmitted to us, there is no copy of your data on our side to be exposed.</p>
+  <p><strong>Clone only apps you trust.</strong> Cloned apps all run under Kyvo’s identity. They are not
+  fully isolated from each other: a malicious cloned app could read other clones’ data or use the
+  permissions you have granted to Kyvo. The optional app lock protects Kyvo and its shortcuts, but not a
+  clone that is already open in your recent apps. No app can remove every risk.</p>
 
   <h2>8. Children</h2>
   <p>Kyvo is not directed at children under 13 and does not knowingly collect information from anyone,
@@ -102,7 +121,7 @@
   the app after a change means you accept the updated policy.</p>
 
   <h2>10. Contact</h2>
-  <p>Questions about this policy: <a href="mailto:itofilabs@gmail.com">itofilabs@gmail.com</a></p>
+  <p>Developer: Itofi Labs. Questions about this policy: <a href="mailto:itofilabs@gmail.com">itofilabs@gmail.com</a></p>
 </main>
 </body>
 </html>
